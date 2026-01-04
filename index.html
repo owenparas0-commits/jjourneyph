@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 class="title">Hello World!</h1>
+      <p id="currentTime"></p>
+      <script src="script.js"></script>
+  </body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JJourney PH | Discover the Philippines</title>
+  <meta name="description" content="JJourney PH is your ultimate guide to tourist destinations in the Philippines." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #f5f7fa; color: #333; line-height: 1.6; }
+    header {
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 3rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; }
+    nav {
+      background: #023e8a;
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+    .container { max-width: 1100px; margin: auto; padding: 40px 20px; }
+    .section-title { text-align: center; margin-bottom: 30px; }
+    .destinations {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card div { padding: 15px; }
+    .card h3 { margin-bottom: 10px; }
+    footer {
+      background: #03045e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>JJourney PH</h1>
+  <p>Your Journey Through the Philippines</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#destinations">Destinations</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="container" id="destinations">
+  <h2 class="section-title">Top Destinations</h2>
+  <div class="destinations">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Palawan">
+      <div>
+        <h3>Palawan</h3>
+        <p>Crystal-clear lagoons, limestone cliffs, and island hopping adventures.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86" alt="Bohol Chocolate Hills">
+      <div>
+        <h3>Bohol</h3>
+        <p>Famous for the Chocolate Hills, tarsiers, and white-sand beaches.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600508774634-4e11d34730e2" alt="Siargao Island">
+      <div>
+        <h3>Siargao</h3>
+        <p>Surfing capital of the Philippines with relaxed island vibes.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b" alt="Boracay Beach">
+      <div>
+        <h3>Boracay</h3>
+        <p>World-famous white sand beach and vibrant nightlife.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Mayon Volcano">
+      <div>
+        <h3>Albay (Mayon Volcano)</h3>
+        <p>Iconic perfect-cone volcano and scenic landscapes.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1526481280691-9069f4f6b4d1" alt="Banaue Rice Terraces">
+      <div>
+        <h3>Banaue</h3>
+        <p>UNESCO-listed rice terraces carved into the mountains.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2" alt="Kawasan Falls Cebu">
+      <div>
+        <h3>Cebu (Kawasan Falls)</h3>
+        <p>Turquoise waterfalls and canyoneering adventures.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1558980664-10ea33f3a0b6" alt="Vigan Heritage Village">
+      <div>
+        <h3>Vigan</h3>
+        <p>Spanish-era architecture and cobblestone streets.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1583391733956-6c782c3c08c3" alt="Sagada Mountains">
+      <div>
+        <h3>Sagada</h3>
+        <p>Misty mountains, hanging coffins, and caves.</p>
+      </div>
+    </div>
+
+  </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1589394812049-d09a7e6b2c0b" alt="Bohol">
+      <div>
+        <h3>Bohol</h3>
+        <p>Home of the Chocolate Hills, tarsiers, and stunning beaches.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600508774634-4e11d34730e2" alt="Siargao">
+      <div>
+        <h3>Siargao</h3>
+        <p>The surfing capital of the Philippines with laid-back island vibes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="gallery">
+  <h2 class="section-title">Travel Gallery</h2>
+  <div class="destinations">
+    <div class="card"><img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b" alt="Boracay Beach"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86" alt="Chocolate Hills Bohol"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Mayon Volcano"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1526481280691-9069f4f6b4d1" alt="Banaue Rice Terraces"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Island Hopping"></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2" alt="Cebu Kawasan Falls"></div>
+  </div>
+</section>
+
+<section class="container" id="about">
+  <h2 class="section-title">About JJourney PH</h2>
+  <p style="text-align:center; max-width:800px; margin:auto;">
+    JJourney PH is a travel website dedicated to showcasing the beauty, culture, and destinations of the Philippines. From famous tourist spots to hidden gems, we help travelers plan meaningful journeys across the islands.
+  </p>
+</section>
+
+<footer id="contact">
+  <p>&copy; 2026 JJourney PH | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
